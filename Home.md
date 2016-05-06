@@ -1,5 +1,7 @@
 # Curriculum Vitae Manager
 
+Web application for creating curriculum vitae, storing it in XML and transforming into LaTeX
+
 ## Authors and Contributors
 
 ### @NorbertFabian
