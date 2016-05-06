@@ -1,17 +1,19 @@
-Authors and Contributors
+# Curriculum Vitae Manager
 
-@NorbertFabian
-Vytvoriť entiy
-Vytvoriť Create Update Delete XML CV
-Vytvoriť Controllery
+## Authors and Contributors
 
-@OndrejZeman
-Vytvoriť login - Spring Security
-Vytvoriť registráciu
+### @NorbertFabian
+* Vytvoriť entiy
+* Vytvoriť Create Update Delete XML CV
+* Vytvoriť Controllery
 
-@DavidOsicka
-XSLT na transformácia (z XML na LaTeX)
-Download LaTeX ako PDF
+### @OndrejZeman
+* Vytvoriť login - Spring Security
+* Vytvoriť registráciu
 
-@SimonPavlik
-Vytvorenie JSP stránok
+### @DavidOsicka
+* XSLT na transformácia (z XML na LaTeX)
+* Download LaTeX ako PDF
+
+### @SimonPavlik
+* Vytvorenie JSP stránok
