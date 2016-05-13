@@ -10,17 +10,20 @@ Further it is possible to translate parts of CV into English, transform it into 
 ## Authors and Contributors
 
 ### @NorbertFabian
-* Vytvoriť entiy
-* Vytvoriť Create Update Delete XML CV
-* Vytvoriť Controllery
+* Implement entities
+* Implement Create Update Delete XML CV
+* Implement Controllers
 
 ### @OndrejZeman
-* Vytvoriť login - Spring Security
-* Vytvoriť registráciu
+* Implement login - Spring Security
+* Implement registration
 
 ### @DavidOsicka
-* XSLT na transformácia (z XML na LaTeX)
-* Download LaTeX ako PDF
+* Create XSLT script (from XML to LaTeX)
+* Implement service for using the XSLT script
+* Implement download as PDF
 
 ### @SimonPavlik
-* Vytvorenie JSP stránok
+* Create create CV JSP
+* Create load CV JSP
+* Create update CV JSP
