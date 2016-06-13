@@ -18,6 +18,9 @@ It provides users with possibility to create his profile make a CV, save it into
 User can register to the application and their login data are save in PostgreSQL. User authentication is provided by Spring Security. After log in the application user can create his curriculum vitae by filling the create CV form. Data from the form are persisted in XML files by user's name. Afterwards the user can edit his CV anytime. XML changes are managed as DOM. The user has the possibility to download his CV as PDF document. Before download, the XML file is transformed to a LaTex document with special template and the pdf document is generated, this is done thanks to XSLT technology which also translates static phrases as headlines and so on into English or Slovak. PDF document is genarated from Tex Document by calling of external LaTex compiler and the document is then send to the user as stream of bytes. The frontend of the application is implemented using JSP. The frontend provides for the user the possibility to switch between many languages of the main elements of his CV. 
 
 
+## Frontend description
+
+Frontend is made with JSP and JSP Standard Tag Library(JSTL). I have used bootstrap framework for development of responsive and good looking web application. In addition I made some custom css styles as well as some scripts for buttons (add new group of elements). I have also used JQuery, bootstrap.js and some free-to-use fonts. Every page is made in two language variants - English and Slovak.
 
 ## Authors and Contributors
 
@@ -37,6 +40,7 @@ User can register to the application and their login data are save in PostgreSQL
 * implement translation of static phrases in XSLT
 
 ### @SimonPavlik
-* Create create CV JSP
-* Create load CV JSP
-* Create update CV JSP
+* User Interface
+* JSP and JSTL
+* Translations
+* JSP Update page
